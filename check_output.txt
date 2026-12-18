@@ -1,0 +1,7 @@
+force 1 root strictly between 1.656 and 1.657
+force 2.035 root strictly between 5.812 and 5.813
+force 3 root strictly between 14.406 and 14.407
+force 10 root strictly between 466.091 and 466.092
+25-unit horizon; two invalid alternatives rejected
+60 fields, 12 first-shell cases, nonzero sign controls 48
+maximum absolute determinant discrepancy 1.1368683772161603e-12
